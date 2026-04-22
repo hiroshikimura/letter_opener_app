@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta content='text/html; charset=UTF-8' http-equiv='Content-Type' />
+    <style>
+      body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+      h1 { color: #0066cc; }
+      ul { background: #f4f4f4; padding: 20px; border-radius: 5px; }
+      li { margin: 10px 0; }
+    </style>
+  </head>
+  <body>
+    <h1><%= @greeting %></h1>
+    <p>This is a rich HTML email with styling.</p>
+    <h2>Items:</h2>
+    <ul>
+      <% @items.each do |item| %>
+        <li><%= item %></li>
+      <% end %>
+    </ul>
+    <p><strong>Thank you!</strong></p>
+  </body>
+</html>
